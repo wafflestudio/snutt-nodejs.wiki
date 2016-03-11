@@ -123,11 +123,38 @@ title | 테이블 이름 | `'나의 테이블'`
 같은 이름의 테이블이 존재하는 등의 발생시 500
 ***
 ## GET tables/:id/
+해당 테이블의 정보를 반환합니다.
+### Output
+```JSON
+{
+  "year": 2016,
+  "semester": 1,
+  "title": "나의 시간표",
+  "_id": "56d40a486adb94bf3dc47eb2",
+  "lecture_list": [
+    "..."
+  ]
+}
+```
 ***
 ## DELETE tables/:id/
+해당 테이블을 삭제합니다.
+### Output
+```
+ok
+```
+실패시 500 상태 코드와 함께
+```
+delete timetable failed
+```
 ***
 ## POST tables/:id/copy/
 테이블을 복사하고 복사된 테이블의 id를 반환합니다.
+### Output (Example)
+```
+56d40a486adb94bf3dc47eb2
+```
+같은 이름의 테이블이 존재하는 등의 발생시 500
 ***
 ## PUT tables/:id/
 테이블의 타이틀을 업데이트합니다.
@@ -136,12 +163,37 @@ name | description | example
 ---- | ---- | ----
 title | 새 테이블 이름 | `'나의 테이블'`
 ### Output
-JSON of updated timetable
+```
+ok
+```
+실패시 500 상태 코드와 함께
+```
+update timetable title failed
+```
 ***
 ## POST tables/:id/lecture/
+테이블에 강의를 삽입합니다.
+name | description | example
+---- | ---- | ----
+lecture | json object of lecture to add |
 ***
+### Output
+```
+ok
+```
+실패시 에러 상태코드(404, 500)와 함께 에러메세지 출력
 ## PUT tables/:id/lecture/
 ***
 ## DELETE tables/:id/lecture/
+테이블에서 강의를 삭제합니다.
+name | description | example
+---- | ---- | ----
+lecture_id | 삭제할 강의의 `_id`| `'56d40a486adb94bf3dc47eb2'`
+***
+### Output
+```
+ok
+```
+실패시 에러 상태코드(404, 500)와 함께 에러메세지 출력
 ***
 ## POST tables/:id/lectures/
