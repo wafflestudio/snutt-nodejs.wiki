@@ -37,7 +37,40 @@ Mon Feb 29 2016 13:18:38 GMT+0900 (KST)
 ```
 ***
 ## GET tags/:year/:semester/
-Get tags.
+태그의 전체 목록을 반환합니다.
+### Output
+정렬된 태그 목록을 반환합니다.
+```JSON
+{
+  "classification": [
+    "교양",
+    "전공",
+    "전선",
+    "..."
+  ],
+  "department": [
+    "건설환경공학부",
+    "건축학과",
+    "..."
+  ],
+  "academic_year": [
+    "1학년",
+    "2학년",
+    "석사",
+    "..."
+  ],
+  "credit": [
+    "1학점",
+    "2학점",
+    "..."
+  ],
+  "instructor": [
+    "문봉길",
+    "하순회",
+    "..."
+  ]
+}
+```
 ## GET tables/
 ## POST tables/
 ## GET tables/:id/
