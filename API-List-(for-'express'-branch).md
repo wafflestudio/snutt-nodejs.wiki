@@ -173,23 +173,34 @@ update timetable title failed
 ***
 ## POST tables/:id/lecture/
 테이블에 강의를 삽입합니다.
+
 name | description | example
 ---- | ---- | ----
 lecture | json object of lecture to add |
-***
 ### Output
 ```
 ok
 ```
-실패시 에러 상태코드(404, 500)와 함께 에러메세지 출력
+실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
+***
 ## PUT tables/:id/lecture/
+테이블에 있는 강의를 업데이트합니다.
+
+name | description | example
+---- | ---- | ----
+lecture | 업데이트할 강의의 JSON. `_id`를 포함해야하고 강의 JSON 전체가 아닌 업데이트하고자 하는 일부 요소|
+### Output
+```
+ok
+```
+실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
 ***
 ## DELETE tables/:id/lecture/
 테이블에서 강의를 삭제합니다.
+
 name | description | example
 ---- | ---- | ----
 lecture_id | 삭제할 강의의 `_id`| `'56d40a486adb94bf3dc47eb2'`
-***
 ### Output
 ```
 ok
