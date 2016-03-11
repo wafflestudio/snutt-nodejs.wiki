@@ -1,35 +1,62 @@
-# snutt
-SNU Timetable
+# APIs
+모든 API url 앞에는 `/api/` prefix
+***
+## POST auth/login_local/
+로그인합니다.
 
-## APIs
-All urls have `/api/` prefix
-### POST auth/login_local/
 name | description | example
 ---- | ---- | ----
-id | 유저 아이디 | snutt
-password | 비밀번호 | abcd
+id | 유저 아이디 | 'snutt'
+password | 비밀번호 | 'abcd'
 
-#### Output
+### Output
 Token
 
-### POST search_query/
+***
+## POST search_query/
+강의를 검색합니다.
+
 name | description | example
 ---- | ---- | ----
 year | 연도 | 2016
-semester | 학기 (1, S, 2, W가 아닌 1, 2, 3, 4) | 1
+semester | 학기 (1, S, 2, W가 아닌 1, 2, 3, 4) | '1'
 title | |
 credit | |
 professor | |
 department | |
 time | |
 
-#### Output
+### Output
 JSON of lectures
+***
+## GET tags/:year/:semester/update_time/
+Get tag update time.
+### Output (Example)
+```
+Mon Feb 29 2016 13:18:38 GMT+0900 (KST)
+```
+***
+## GET tags/:year/:semester/
+Get tags.
+## GET tables/
+## POST tables/
+## GET tables/:id/
+## DELETE tables/:id/
+***
+## POST tables/:id/copy/
+테이블을 복사하고 복사된 테이블의 id를 반환합니다.
+***
+## PUT tables/:id/
+테이블의 타이틀을 업데이트합니다.
 
-### GET :year/:semester/update_time/
-### GET :year/:semester/
-### GET tables/
-### POST tables/
-### GET tables/:id/
-### POST tables/:id/lecture/
-###
+name | description | example
+---- | ---- | ----
+title | 새 테이블 이름 | 'new table id'
+
+### Output
+JSON of updated timetable
+
+## POST tables/:id/lecture/
+## PUT tables/:id/lecture/
+## DELETE tables/:id/lecture/
+## POST tables/:id/lectures/
