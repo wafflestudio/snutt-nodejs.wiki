@@ -30,7 +30,7 @@ time | |
 JSON of lectures
 ***
 ## GET tags/:year/:semester/update_time/
-Get tag update time.
+태그가 업데이트된 시각을 반환합니다. 클라이언트는 response 전체를 string으로 저장한 후 exact match로 비교하는 것이 권장됩니다.
 ### Output (Example)
 ```
 Mon Feb 29 2016 13:18:38 GMT+0900 (KST)
