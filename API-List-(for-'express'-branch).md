@@ -6,8 +6,8 @@
 
 name | description | example
 ---- | ---- | ----
-id | 유저 아이디 | 'snutt'
-password | 비밀번호 | 'abcd'
+id | 유저 아이디 | `'snutt'`
+password | 비밀번호 | `'abcd'`
 
 ### Output
 Token
@@ -18,13 +18,27 @@ Token
 
 name | description | example
 ---- | ---- | ----
-year | 연도 | 2016
-semester | 학기 (1, S, 2, W가 아닌 1, 2, 3, 4) | '1'
-title | |
-credit | |
-professor | |
-department | |
-time | |
+year | 연도 | `2016`
+semester | 학기 (1, S, 2, W가 아닌 1, 2, 3, 4) | `'1'`
+title | 강의명 | `'수학 및 연습 1'`
+credit | 학점 | `3`
+professor | 강사 | `'하순회'`
+department | 학과 | `'컴퓨터공학부'`
+time | 시간 | 아래 참고
+```JSON
+{
+  "day": 0,
+  "start": 3,
+  "len": 1.5,
+  "place": "003-104"
+},
+{
+  "day": 2,
+  "start": 3,
+  "len": 1.5,
+  "place": "003-104"
+}
+```
 
 ### Output
 JSON of lectures
@@ -72,6 +86,24 @@ Mon Feb 29 2016 13:18:38 GMT+0900 (KST)
 }
 ```
 ## GET tables/
+유저가 가진 테이블 목록을 반환합니다.
+### OUTPUT (Example)
+```
+[
+  {
+    "year": 2016,
+    "semester": 1,
+    "title": "나의 시간표",
+    "_id": "56d40a486adb94bf3dc47eb2"
+  },
+  {
+    "year": 2016,
+    "semester": 1,
+    "title": "나의 시간표(copy)",
+    "_id": "56d40bf01bfb7d233f82b074"
+  }
+]
+```
 ## POST tables/
 ## GET tables/:id/
 ## DELETE tables/:id/
@@ -84,8 +116,8 @@ Mon Feb 29 2016 13:18:38 GMT+0900 (KST)
 
 name | description | example
 ---- | ---- | ----
-title | 새 테이블 이름 | 'new table id'
-
+title | 새 테이블 이름 | `'나의 테이블'`
+블
 ### Output
 JSON of updated timetable
 
