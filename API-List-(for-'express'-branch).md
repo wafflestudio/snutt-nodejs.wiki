@@ -85,6 +85,7 @@ Mon Feb 29 2016 13:18:38 GMT+0900 (KST)
   ]
 }
 ```
+***
 ## GET tables/
 유저가 가진 테이블 목록을 반환합니다.
 ### OUTPUT (Example)
@@ -104,6 +105,7 @@ Mon Feb 29 2016 13:18:38 GMT+0900 (KST)
   }
 ]
 ```
+***
 ## POST tables/
 테이블을 새로 생성합니다.
 
@@ -114,16 +116,14 @@ semester | 학기 | `4`
 title | 테이블 이름 | `'나의 테이블'`
 
 ### Output (Example)
-```JSON
-{
-  "year": 2016,
-  "semester": 1,
-  "title": "나의 테이블",
-  "_id": "56d40a486adb94bf3dc47eb2"
-}
+생성된 테이블 id 반환
 ```
-에러 발생시 500
+56d40a486adb94bf3dc47eb2
+```
+같은 이름의 테이블이 존재하는 등의 발생시 500
+***
 ## GET tables/:id/
+***
 ## DELETE tables/:id/
 ***
 ## POST tables/:id/copy/
@@ -135,11 +135,13 @@ title | 테이블 이름 | `'나의 테이블'`
 name | description | example
 ---- | ---- | ----
 title | 새 테이블 이름 | `'나의 테이블'`
-블
 ### Output
 JSON of updated timetable
-
+***
 ## POST tables/:id/lecture/
+***
 ## PUT tables/:id/lecture/
+***
 ## DELETE tables/:id/lecture/
+***
 ## POST tables/:id/lectures/
