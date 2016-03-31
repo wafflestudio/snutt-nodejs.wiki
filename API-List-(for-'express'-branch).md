@@ -22,8 +22,10 @@ year | 연도 | `2016`
 semester | 학기 ('1', 'S', '2', 'W'가 아닌 1, 2, 3, 4) | `1`
 title | 강의명 | `"수학 및 연습 1"` or `"수및연1"`
 credit | 학점 배열 | `[2, 3]`
+academic_year | 학년 배열 | `["3학년", "4학년"]`
 instructor | 강사 배열 | `["하순회", "엄현상"]`
 department | 학과 배열 | `["컴퓨터공학과", "국어교육과"]` or `["컴공", "국교"]`
+category | 교양영역 배열 | `["문화와 예술", "체육"]`
 time | 시간 | 아래 참고
 ```JSON공
 {
@@ -40,8 +42,67 @@ time | 시간 | 아래 참고
 }
 ```
 
-### Output
-JSON of lectures
+### Sample Input
+```json
+{
+    "year":2016,
+    "semester":1,
+    "credit":[1],
+    "academic_year":["3학년"],
+    "department":["컴공"]
+}
+```
+
+### Sample Output
+```json
+[
+  {
+    "year": 2016,
+    "semester": 1,
+    "classification": "전선",
+    "department": "컴퓨터공학부",
+    "academic_year": "3학년",
+    "course_number": "400.320",
+    "lecture_number": "002",
+    "course_title": "공학연구의 실습 1",
+    "credit": 1,
+    "class_time": "화(13-1)/목(13-1)",
+    "instructor": "이제희",
+    "quota": 15,
+    "enrollment": 0,
+    "remark": "컴퓨터공학부 및 제2전공생만 수강가능",
+    "category": "",
+    "created_at": "2016-03-31T07:56:44.137Z",
+    "updated_at": "2016-03-31T07:56:44.137Z",
+    "_id": "56fcd83c041742971bd20a86",
+    "class_time_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "class_time_json": [
+      {
+        "day": 1,
+        "start": 13,
+        "len": 1,
+        "place": "302-308",
+        "_id": "56fcd83c041742971bd20a88"
+      },
+      {
+        "day": 3,
+        "start": 13,
+        "len": 1,
+        "place": "302-308",
+        "_id": "56fcd83c041742971bd20a87"
+      }
+    ],
+    "__v": 0
+  }
+]
+```
 ***
 ## GET tags/:year/:semester/update_time/
 태그가 업데이트된 시각을 반환합니다. 클라이언트는 response 전체를 string으로 저장한 후 exact match로 비교하는 것이 권장됩니다.
