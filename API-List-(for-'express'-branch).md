@@ -21,9 +21,9 @@ name | description | example
 year | 연도 | `2016`
 semester | 학기 ('1', 'S', '2', 'W'가 아닌 1, 2, 3, 4) | `1`
 title | 강의명 | `'수학 및 연습 1'`
-credit | 학점 | `3`
-professor | 강사 | `'하순회'`
-department | 학과 | `'컴퓨터공학부'`
+credit | 학점 배열 | `[2, 3]`
+instructor | 강사 배열 | `'[하순회, 엄현상]'`
+department | 학과 배열 | `'[컴퓨터공학부, 국어교육학과]'`
 time | 시간 | 아래 참고
 ```JSON
 {
