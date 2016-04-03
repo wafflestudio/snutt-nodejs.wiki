@@ -24,7 +24,7 @@ title | 강의명 (like 검색) | `"수학 및 연습 1"` or `"수및연1"`
 credit | 학점 배열 | `[2, 3]`
 academic_year | 학년 배열 | `["3학년", "4학년"]`
 instructor | 강사 배열 | `["하순회", "엄현상"]`
-department | 학과 배열 (like 검색) | `["컴퓨터공학과", "국어교육과"]` or `["컴공", "국교"]`
+department | 학과 배열 | `["컴퓨터공학부", "국어교육과"]`
 category | 교양영역 배열 | `["문화와 예술", "체육"]`
 time | 시간 | 아래 참고
 ```JSON
@@ -49,7 +49,7 @@ time | 시간 | 아래 참고
     "semester":1,
     "credit":[1],
     "academic_year":["3학년"],
-    "department":["컴공"]
+    "department":["컴퓨터공학부"]
 }
 ```
 
