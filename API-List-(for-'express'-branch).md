@@ -229,9 +229,8 @@ name | description | example
 ---- | ---- | ----
 title | 새 테이블 이름 | `'나의 테이블'`
 ### Output
-```
-ok
-```
+업데이트된 테이블의 _id
+
 실패시 500 상태 코드와 함께
 ```
 update timetable title failed
@@ -244,9 +243,8 @@ name | description | example
 ---- | ---- | ----
 lecture | json object of lecture to add |
 ### Output
-```
-ok
-```
+삽입된 lecture의 id
+
 실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
 ***
 ## PUT tables/:id/lecture/
@@ -256,9 +254,7 @@ name | description | example
 ---- | ---- | ----
 lecture | 업데이트할 강의의 JSON. `_id`를 포함해야하고 강의 JSON 전체가 아닌 업데이트하고자 하는 일부 요소|
 ### Output
-```
-ok
-```
+업데이트된 lecture의 id
 실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
 ***
 ## DELETE tables/:id/lecture/
