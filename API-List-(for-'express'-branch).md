@@ -2,7 +2,7 @@
 모든 API url 앞에는 `/api/` prefix
 ***
 ## POST auth/login_local/
-로그인합니다.
+페이스북이 아닌 로컬 계정으로 로그인합니다.
 
 name | description | example
 ---- | ---- | ----
@@ -14,13 +14,14 @@ Token
 
 ***
 ## POST search_query/
-강의를 검색합니다.
+강의를 검색합니다. `tags/:year/:semester/`로부터 교과 구분, 학점, 학년, 강사, 학과, 교양영역 정보를 받아올 수 있습니다.
 
 name | description | example
 ---- | ---- | ----
 year | 연도 | `2016`
 semester | 학기 ('1', 'S', '2', 'W'가 아닌 1, 2, 3, 4) | `1`
 title | 강의명 (like 검색) | `"수학 및 연습 1"` or `"수및연1"`
+classification | 교과 구분 배열 | `["전필", "전선"]`
 credit | 학점 배열 | `[2, 3]`
 academic_year | 학년 배열 | `["3학년", "4학년"]`
 instructor | 강사 배열 | `["하순회", "엄현상"]`
@@ -108,11 +109,11 @@ time | 시간 | 아래 참고
 태그가 업데이트된 시각을 반환합니다. 클라이언트는 response 전체를 string으로 저장한 후 exact match로 비교하는 것이 권장됩니다.
 ### Output (Example)
 ```
-Mon Feb 29 2016 13:18:38 GMT+0900 (KST)
+2016-04-03T08:12:02.285Z
 ```
 ***
 ## GET tags/:year/:semester/
-태그의 전체 목록을 반환합니다.
+태그의 전체 목록을 반환합니다. 클라이언트는 매번 태그를 불러오지 않고, `tags/:year/:semester/update_time/`로부터 업데이트 타임을 exact match 비교하여 필요할 때만 호출하여야 합니다.
 ### Output
 정렬된 태그 목록을 반환합니다.
 ```JSON
