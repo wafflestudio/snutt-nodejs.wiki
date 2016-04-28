@@ -245,7 +245,7 @@ name | description | example
 ---- | ---- | ----
 lecture | json object of lecture to add |
 ### Output
-삽입된 lecture의 id
+삽입된 lecture의 JSON Object
 
 실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
 ***
