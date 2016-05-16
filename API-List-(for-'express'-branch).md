@@ -1,6 +1,22 @@
 # APIs
 모든 API url 앞에는 `/api/` prefix
 ***
+## POST auth/register_local/
+페이스북이 아닌 로컬 계정으로 회원가입합니다.
+
+name | description | example
+---- | ---- | ----
+id | 유저 아이디 | `'snutt'`
+password | 비밀번호 | `'abcd'`
+
+### Output
+200 코드와 함께
+```
+ok
+```
+다시 로그인하여 토큰을 받아야합니다.
+
+***
 ## POST auth/login_local/
 페이스북이 아닌 로컬 계정으로 로그인합니다.
 
