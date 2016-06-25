@@ -64,15 +64,49 @@ time | 시간 | 아래 참고
 {
     "year":2016,
     "semester":1,
-    "credit":[1],
-    "academic_year":["3학년"],
-    "department":["컴퓨터공학부"]
+    "title":"공학연구의 실습 1"
 }
 ```
 
 ### Sample Output
 ```json
 [
+  {
+    "year": 2016,
+    "semester": 1,
+    "classification": "전선",
+    "department": "전기·정보공학부",
+    "academic_year": "3학년",
+    "course_number": "400.320",
+    "lecture_number": "001",
+    "course_title": "공학연구의 실습 1",
+    "credit": 1,
+    "class_time": "토(1-2)",
+    "instructor": "이혁재",
+    "quota": 20,
+    "enrollment": 4,
+    "remark": "",
+    "category": "",
+    "_id": "576e4c63448362ae249e73e6",
+    "class_time_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      251658240
+    ],
+    "class_time_json": [
+      {
+        "day": 5,
+        "start": 1,
+        "len": 2,
+        "place": "301-103",
+        "_id": "576e4c63448362ae249e73e7"
+      }
+    ],
+    "__v": 0
+  },
   {
     "year": 2016,
     "semester": 1,
@@ -86,12 +120,10 @@ time | 시간 | 아래 참고
     "class_time": "화(13-1)/목(13-1)",
     "instructor": "이제희",
     "quota": 15,
-    "enrollment": 0,
-    "remark": "컴퓨터공학부 및 제2전공생만 수강가능",
+    "enrollment": 11,
+    "remark": "®컴퓨터공학부 및 제2전공생만 수강가능",
     "category": "",
-    "created_at": "2016-03-31T07:56:44.137Z",
-    "updated_at": "2016-03-31T07:56:44.137Z",
-    "_id": "56fcd83c041742971bd20a86",
+    "_id": "576e4c63448362ae249e73e8",
     "class_time_mask": [
       0,
       12,
@@ -106,14 +138,14 @@ time | 시간 | 아래 참고
         "start": 13,
         "len": 1,
         "place": "302-308",
-        "_id": "56fcd83c041742971bd20a88"
+        "_id": "576e4c63448362ae249e73ea"
       },
       {
         "day": 3,
         "start": 13,
         "len": 1,
         "place": "302-308",
-        "_id": "56fcd83c041742971bd20a87"
+        "_id": "576e4c63448362ae249e73e9"
       }
     ],
     "__v": 0
