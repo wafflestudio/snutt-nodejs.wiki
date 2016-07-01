@@ -294,12 +294,8 @@ lecture | json object of lecture to add |
 업데이트된 lecture object
 실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
 ***
-## DELETE tables/:id/lecture/
+## DELETE tables/:table_id/lecture/:lecture_id
 테이블에서 강의를 삭제합니다.
-
-name | description | example
----- | ---- | ----
-lecture_id | 삭제할 강의의 `_id`| `'56d40a486adb94bf3dc47eb2'`
 ### Output
 ```
 ok
