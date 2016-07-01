@@ -32,7 +32,7 @@ Token
 ## POST search_query/
 강의를 검색합니다. `tags/:year/:semester/`로부터 교과 구분, 학점, 학년, 강사, 학과, 교양영역 정보를 받아올 수 있습니다.
 
-name | description | example
+member | description | example
 ---- | ---- | ----
 year | 연도 | `2016`
 semester | 학기 ('1', 'S', '2', 'W'가 아닌 1, 2, 3, 4) | `1`
@@ -43,22 +43,7 @@ academic_year | 학년 배열 | `["3학년", "4학년"]`
 instructor | 강사 배열 | `["하순회", "엄현상"]`
 department | 학과 배열 | `["컴퓨터공학부", "국어교육과"]`
 category | 교양영역 배열 | `["문화와 예술", "체육"]`
-time | 시간 | 아래 참고
-```JSON
-{
-  "day": 0,
-  "start": 3,
-  "len": 1.5,
-  "place": "003-104"
-},
-{
-  "day": 2,
-  "start": 3,
-  "len": 1.5,
-  "place": "003-104"
-}
-```
-
+time_mask | 시간 검색. 32bit signed int 6개의 배열을 받습니다. 각 entry는 30bit 길이의 non-negative numeric bitmask입니다. 첫번째 원소가 월요일이고 마지막 원소는 토요일입니다. MSB가 0교시이며 2bit가 1시간입니다. **Exact match가 아닌 해당 mask 안에 있는 강의를 검색합니다.**| 화요일과 목요일, 각 13교시부터 1시간 동안 진행할 때 `[0, 12, 0, 12, 0, 0]`
 ### Sample Input
 ```json
 {
