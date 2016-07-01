@@ -30,26 +30,26 @@ Token
 
 ***
 ## POST search_query/
-강의를 검색합니다. `tags/:year/:semester/`로부터 교과 구분, 학점, 학년, 강사, 학과, 교양영역 정보를 받아올 수 있습니다.
+강의를 검색합니다. `tags/:year/:semester/`로부터 교과 구분, 학점, 학년, 강사, 학과, 교양영역 정보를 받아올 수 있습니다. input의 각 member는 AND 연산이고 time_mask를 제외한 member 안의 원소들은 OR 연산입니다.
 
 member | description | example
 ---- | ---- | ----
 year | 연도 | `2016`
 semester | 학기 ('1', 'S', '2', 'W'가 아닌 1, 2, 3, 4) | `1`
-title | 강의명 (like 검색) | `"수학 및 연습 1"` or `"수및연1"`
-classification | 교과 구분 배열 | `["전필", "전선"]`
-credit | 학점 배열 | `[2, 3]`
-academic_year | 학년 배열 | `["3학년", "4학년"]`
-instructor | 강사 배열 | `["하순회", "엄현상"]`
-department | 학과 배열 | `["컴퓨터공학부", "국어교육과"]`
-category | 교양영역 배열 | `["문화와 예술", "체육"]`
-time_mask | 시간 검색. 32bit signed int 6개의 배열을 받습니다. 각 entry는 30bit 길이의 non-negative numeric bitmask입니다. 첫번째 원소가 월요일이고 마지막 원소는 토요일입니다. MSB가 0교시이며 2bit가 1시간입니다. **Exact match가 아닌 해당 mask 안에 있는 강의를 검색합니다.**| 화요일과 목요일, 각 13교시부터 1시간 동안 진행할 때 `[0, 12, 0, 12, 0, 0]`
+title | Optional. 강의명. 정규표현식을 통해 유사한 강의명을 모두 검색합니다. | `"수학 및 연습 1"` or `"수및연1"`
+classification | Optional. 교과 구분 배열 | `["전필", "전선"]`
+credit | Optional. 학점 배열 | `[2, 3]`
+academic_year | Optional. 학년 배열 | `["3학년", "4학년"]`
+instructor | Optional. 강사 배열 | `["하순회", "엄현상"]`
+department | Optional. 학과 배열 | `["컴퓨터공학부", "국어교육과"]`
+category | Optional. 교양영역 배열 | `["문화와 예술", "체육"]`
+time_mask | Optional. 시간 검색. 32bit signed int 6개의 배열을 받습니다. 각 entry는 30bit 길이의 non-negative numeric bitmask입니다. 첫번째 원소가 월요일이고 마지막 원소는 토요일입니다. MSB가 0교시이며 2bit가 1시간입니다. **Exact match가 아닌 해당 mask 안에 있는 강의를 검색합니다.**| 화요일과 목요일, 각 13교시부터 1시간 동안 진행할 때 `[0, 12, 0, 12, 0, 0]`
 ### Sample Input
 ```json
 {
-    "year":2016,
+    "year":2016,실
     "semester":1,
-    "title":"공학연구의 실습 1"
+    "title":"공연실1"
 }
 ```
 
@@ -196,13 +196,15 @@ time_mask | 시간 검색. 32bit signed int 6개의 배열을 받습니다. 각 
     "year": 2016,
     "semester": 1,
     "title": "나의 시간표",
-    "_id": "56d40a486adb94bf3dc47eb2"
+    "_id": "56d40a486adb94bf3dc47eb2",
+    "updated_at": "2016-06-30T07:56:03.324Z"
   },
   {
     "year": 2016,
     "semester": 1,
     "title": "나의 시간표(copy)",
-    "_id": "56d40bf01bfb7d233f82b074"
+    "_id": "56d40bf01bfb7d233f82b074",
+    "updated_at": "2016-07-01T08:01:06.648Z"
   }
 ]
 ```
@@ -234,7 +236,8 @@ title | 테이블 이름 | `'나의 테이블'`
   "_id": "56d40a486adb94bf3dc47eb2",
   "lecture_list": [
     "..."
-  ]
+  ],
+  "updated_at": "2016-07-01T08:01:06.648Z"
 }
 ```
 ***
@@ -282,14 +285,13 @@ lecture | json object of lecture to add |
 
 실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
 ***
-## PUT tables/:id/lecture/
+## PUT tables/:table_id/lecture/:lecture_id
 테이블에 있는 강의를 업데이트합니다.
 
-name | description | example
----- | ---- | ----
-lecture | 업데이트할 강의의 JSON. `_id`를 포함해야하고 강의 JSON 전체가 아닌 업데이트하고자 하는 일부 요소|
+### Input
+업데이트할 강의의 JSON. 강의 JSON 전체가 아닌 업데이트하고자 하는 일부 요소만을 포함합니다. course_number와 lecture_number는 수정할 수 없으며 에러가 반환됩니다.
 ### Output
-업데이트된 lecture의 id
+업데이트된 lecture object
 실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
 ***
 ## DELETE tables/:id/lecture/
