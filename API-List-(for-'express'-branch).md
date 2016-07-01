@@ -47,7 +47,7 @@ time_mask | Optional. 시간 검색. 32bit signed int 6개의 배열을 받습�
 ### Sample Input
 ```json
 {
-    "year":2016,실
+    "year":2016,
     "semester":1,
     "title":"공연실1"
 }
