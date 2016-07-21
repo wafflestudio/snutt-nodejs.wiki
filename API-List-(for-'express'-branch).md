@@ -3,6 +3,7 @@
 
 ## Authentication
 헤더에 다음 정보를 추가하여야 합니다.
+
 name | description
 ---- | ---- | ----
 x-access-apikey | app마다 주어지는 고유한 api key입니다. 서버 관리자에게 문의하세요. 모든 api에 필수입니다.
