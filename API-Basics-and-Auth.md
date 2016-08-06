@@ -20,8 +20,10 @@ password | 비밀번호 | `'abcd'`
 
 ### Output
 200 코드와 함께
-```
-ok
+```json
+{
+  "message" : "ok"
+}
 ```
 다시 로그인하여 토큰을 받아야합니다.
 
@@ -35,4 +37,8 @@ id | 유저 아이디 | `'snutt'`
 password | 비밀번호 | `'abcd'`
 
 ### Output
-Token
+```json
+{
+  "token" : "..."
+}
+```
