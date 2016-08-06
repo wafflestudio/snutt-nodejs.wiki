@@ -1,8 +1,10 @@
 ## GET tags/:year/:semester/update_time/
 태그가 업데이트된 시각을 반환합니다. 클라이언트는 매번 태그를 조회하지 않고 업데이트 시각을 비교하여 필요할 때만 호출하여야 합니다.
 ### Output (Example)
-```
-1459671122285
+```json
+{
+  "updated_at": "1459671122285"
+}
 ```
 ***
 ## GET tags/:year/:semester/
