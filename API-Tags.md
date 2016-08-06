@@ -3,7 +3,7 @@
 ### Output (Example)
 ```json
 {
-  "updated_at": "1459671122285"
+  "updated_at": 1459671122285
 }
 ```
 ***
