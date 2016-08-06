@@ -110,6 +110,7 @@ explicit | (Optional) 값에 관계없이 set되면 마지막 알림 체크 시�
 ***
 ## Notification Details
 현재 Notification에는 3가지 타입이 있습니다.
+
 Type | Number | Description
 ---- | ------ | -----------
 NORMAL | 0 | `detail`이 null인 일반 텍스트 알림입니다.
