@@ -9,3 +9,4 @@
  * [[Tags|API Tags]]
  * [[Timetable|API Timetable]]
  * [[Notification|API Notification]]
+ * [[User|API User]]
