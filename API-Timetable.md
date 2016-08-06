@@ -55,10 +55,7 @@ title | 테이블 이름 | `'나의 테이블'`
 ### Output
 유저가 가진 테이블 목록을 반환합니다.
 
-실패시 500 상태 코드와 함께
-```
-delete timetable failed
-```
+실패시 500
 ***
 ## POST tables/:id/copy/
 테이블을 복사합니다.
@@ -76,10 +73,7 @@ title | 새 테이블 이름 | `'나의 테이블'`
 ### Output
 유저가 가진 테이블 목록을 반환합니다.
 
-실패시 500 상태 코드와 함께
-```
-update timetable title failed
-```
+실패시 500
 ***
 ## POST tables/:id/lecture/
 테이블에 강의를 삽입합니다.
@@ -90,7 +84,7 @@ lecture | json object of lecture to add |
 ### Output
 삽입된 lecture가 포함된 테이블 객체를 반환합니다.
 
-실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
+실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지
 ***
 ## PUT tables/:table_id/lecture/:lecture_id
 테이블에 있는 강의를 업데이트합니다.
@@ -99,11 +93,11 @@ lecture | json object of lecture to add |
 업데이트할 강의의 JSON. 강의 JSON 전체가 아닌 업데이트하고자 하는 일부 요소만을 포함합니다. course_number와 lecture_number는 수정할 수 없으며 에러가 반환됩니다.
 ### Output
 업데이트된 lecture가 포함된 테이블 객체를 반환합니다.
-실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
+실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지
 ***
 ## DELETE tables/:table_id/lecture/:lecture_id
 테이블에서 강의를 삭제합니다.
 ### Output
 삭제된 lecture가 있던 현재 테이블 객체를 반환합니다.
 
-실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지 출력
+실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지
