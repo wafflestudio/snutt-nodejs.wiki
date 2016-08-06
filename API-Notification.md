@@ -95,7 +95,7 @@ explicit | (Optional) 값에 관계없이 set되면 마지막 알림 체크 시�
   }
 ]
 ```
-`detail` 속성은 type에 따라 다른 구조를 가집니다. (나중에 더 자세히..)
+`detail` 속성은 type에 따라 다른 구조를 가집니다. [Notification Details](#notification-details) 참고.
 
 ***
 ## GET notification/count
@@ -106,3 +106,26 @@ explicit | (Optional) 값에 관계없이 set되면 마지막 알림 체크 시�
 ```
 7
 ```
+
+***
+## Notification Details
+현재 Notification에는 3가지 타입이 있습니다.
+Type | Number | Description
+---- | ------ | -----------
+NORMAL | 0 | `detail`이 null인 일반 텍스트 알림입니다.
+COURSEBOOK | 1 | 수강편람이 업데이트 되었을 때 모든 유저에게 전송되는 전역 알림입니다.
+LECTURE | 2 | 내 시간표에 있는 강좌가 업데이트가 되었을 때 강의별로 전송되는 개인 알림입니다.
+
+각 타입 별로 `detail` 필드에는 다른 값이 저장되어 있습니다. `NORMAL` 타입은 `detail`이 null입니다.
+
+`COURSEBOOK` 타입의 경우
+```json
+{
+  updated : [...],
+  removed : [...],
+  created : [...]
+}
+```
+와 같이 세가지 필드가 있습니다. `removed`와 `created`에는 `course_title`, `course_number`, `lecture_number` 세가지 필드를 가진 강의 객체가 원소로서 저장됩니다. `updated`의 경우에는 위의 세 필드와 함께 `before`, `after` 필드가 있는데, 이는 각각 변경 내역을 담은 객체입니다. **오직 변경된 사항**만 담고 있으며 자세한 예는 위 response 예제들을 참고해주세요.
+
+`LECTURE` 타입의 경우 위 `COURSEBOOK` 타입의 `updated` 필드와 같습니다. 자세한 예는 역시 위 response 예제들을 참고해주세요.
