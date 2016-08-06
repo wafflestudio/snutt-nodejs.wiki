@@ -13,6 +13,8 @@ x-access-token | 로그인 시 주어지는 토큰입니다. 일부 api entry에
 ## POST auth/register_local/
 페이스북이 아닌 로컬 계정으로 회원가입합니다.
 
+URI Parameter
+
 name | description | example
 ---- | ---- | ----
 id | 유저 아이디 | `'snutt'`
@@ -31,10 +33,28 @@ password | 비밀번호 | `'abcd'`
 ## POST auth/login_local/
 페이스북이 아닌 로컬 계정으로 로그인합니다.
 
+URI Parameter
+
 name | description | example
 ---- | ---- | ----
 id | 유저 아이디 | `'snutt'`
 password | 비밀번호 | `'abcd'`
+
+### Output
+```json
+{
+  "token" : "..."
+}
+```
+***
+## POST auth/login_fb/
+페이스북 계정으로 로그인합니다.
+
+URI Parameter
+
+name | description | example
+---- | ---- | ----
+fb_id | 페이스북 ID |
 
 ### Output
 ```json
