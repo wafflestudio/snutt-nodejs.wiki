@@ -4,8 +4,8 @@
 ### URL Parameter
 name | description | example
 ---- | ---- | ----
-limit | (Optional) 가져올 알림 개수 | `20` (default)
-offset | (Optional) 오프셋 (for paging) | `0` (default)
+limit | 가져올 알림 개수. Default = 20 | `20`
+offset | 오프셋 (for paging). Default = 0 | `0`
 explicit | (Optional) 값에 관계없이 set되면 마지막 알림 체크 시간을 업데이트합니다(Unread count를 업데이트). 값이 주어지지 않으면 업데이트하지 않습니다. | `1`
 ### Output (Example)
 ```json
