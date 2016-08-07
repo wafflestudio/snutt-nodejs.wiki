@@ -16,7 +16,7 @@
 
 Name | Description | Example
 ---- | ----------- | -------
-fb_name | 페이스북 이름 | `"John"`
+fb_name | 페이스북 이름 | `John
 fb_token | 페이스북 Access 토큰 |
 
 ### Output
