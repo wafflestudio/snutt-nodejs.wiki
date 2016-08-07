@@ -13,11 +13,11 @@
 ## POST user/attach_fb
 페이스북 계정을 연결합니다.
 ### Input
-URI query parameter
 
 Name | Description | Example
 ---- | ----------- | -------
-fb_id | 페이스북 아이디 | 
+fb_name | 페이스북 이름 | `"John"`
+fb_token | 페이스북 Access 토큰 |
 
 ### Output
 갱신된 토큰을 반환합니다.
@@ -45,6 +45,7 @@ fb_id | 페이스북 아이디 |
 ### Output
 ```json
 {
+  "name": "John Smith",
   "attached": true
 }
 ```
