@@ -7,7 +7,7 @@
 name | description
 ---- | ---- | ----
 x-access-apikey | app마다 주어지는 고유한 api key입니다. 서버 관리자에게 문의하세요. 모든 api에 필수입니다.
-x-access-token | 로그인 시 주어지는 토큰입니다. 일부 api entry에는 필수가 아닙니다.
+x-access-token | 로그인 시 주어지는 토큰입니다. `/course_books`, `/search_query`, `/tags`, `/app_version`을 제외한 api에 필수입니다.
 
 ***
 ## POST auth/register_local/
