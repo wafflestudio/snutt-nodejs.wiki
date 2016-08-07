@@ -27,8 +27,8 @@ API Key를 분석하여 서버에 등록된 애플리케이션 버전을 반환�
 
 name | description | example
 ---- | ---- | ----
-id | 유저 아이디 | `'snutt'`
-password | 비밀번호 | `'abcd'`
+id | 유저 아이디 | `snutt`
+password | 비밀번호 | `abc1234`
 
 ### Output
 200 코드와 함께
@@ -45,8 +45,8 @@ password | 비밀번호 | `'abcd'`
 
 name | description | example
 ---- | ---- | ----
-id | 유저 아이디 | `'snutt'`
-password | 비밀번호 | `'abcd'`
+id | 유저 아이디 | `snutt`
+password | 비밀번호 | `abc1234`
 
 ### Output
 ```json
@@ -60,7 +60,7 @@ password | 비밀번호 | `'abcd'`
 
 name | description | example
 ---- | ---- | ----
-fb_name | 페이스북 이름 | `"John Smith"`
+fb_name | 페이스북 이름 | `John Smith`
 fb_token | Access token |
 
 ### Output
