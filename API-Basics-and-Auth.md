@@ -10,6 +10,18 @@ x-access-apikey | app마다 주어지는 고유한 api key입니다. 서버 관�
 x-access-token | 로그인 시 주어지는 토큰입니다. `/course_books`, `/search_query`, `/tags`, `/app_version`을 제외한 api에 필수입니다.
 
 ***
+## GET app_version/
+API Key를 분석하여 서버에 등록된 애플리케이션 버전을 반환합니다.
+
+### Output
+200 코드와 함께
+```json
+{
+  "version" : "1.0.0"
+}
+```
+
+***
 ## POST auth/register_local/
 페이스북이 아닌 로컬 계정으로 회원가입합니다.
 
