@@ -25,6 +25,8 @@ API Key를 분석하여 서버에 등록된 애플리케이션 버전을 반환�
 ## POST auth/register_local/
 페이스북이 아닌 로컬 계정으로 회원가입합니다.
 
+ID 룰은 `/^[a-z0-9]{4,32}$/i`, 패스워드 룰은 `/^(?=.*\d)(?=.*[a-z])\S{6,20}$/i`입니다.
+
 name | description | example
 ---- | ---- | ----
 id | 유저 아이디 | `snutt`
