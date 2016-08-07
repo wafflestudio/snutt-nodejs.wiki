@@ -48,13 +48,12 @@ password | 비밀번호 | `'abcd'`
 ```
 ***
 ## POST auth/login_fb/
-페이스북 계정으로 로그인합니다.
-
-URI Parameter
+페이스북 계정으로 로그인합니다. 계정이 존재하지 않는다면 새 계정을 생성합니다.
 
 name | description | example
 ---- | ---- | ----
-fb_id | 페이스북 ID |
+fb_name | 페이스북 이름 | `"John Smith"`
+fb_token | Access token |
 
 ### Output
 ```json
