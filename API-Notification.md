@@ -119,7 +119,7 @@ LECTURE | 2 | 내 시간표에 있는 강좌가 업데이트가 되었을 때 �
 
 각 타입 별로 `detail` 필드에는 다른 값이 저장되어 있습니다. `NORMAL` 타입은 `detail`이 null입니다.
 
-`COURSEBOOK` 타입의 경우
+### `COURSEBOOK` 타입
 ```json
 {
   "updated" : ["..."],
@@ -127,6 +127,16 @@ LECTURE | 2 | 내 시간표에 있는 강좌가 업데이트가 되었을 때 �
   "created" : ["..."]
 }
 ```
-와 같이 세가지 필드가 있습니다. `removed`와 `created`에는 `course_title`, `course_number`, `lecture_number` 세가지 필드를 가진 강의 객체가 원소로서 저장됩니다. `updated`의 경우에는 위의 세 필드와 함께 `before`, `after` 필드가 있는데, 이는 각각 변경 내역을 담은 객체입니다. _오직 변경된 사항만_ 담고 있으며 자세한 예는 위 response 예제들을 참고해주세요.
+`COURSEBOOK` 타입의 경우 위와 같이 세가지 필드가 있습니다. `removed`와 `created`에는 `course_title`, `course_number`, `lecture_number` 세가지 필드를 가진 강의 객체가 원소로서 저장됩니다. `updated`의 경우에는 위의 세 필드와 함께 `before`, `after` 필드가 있는데, 이는 각각 변경 내역을 담은 객체입니다. _오직 변경된 사항만_ 담고 있으며 자세한 예는 위 response 예제들을 참고해주세요.
 
-`LECTURE` 타입의 경우 위 `COURSEBOOK` 타입과 유사합니다. 강의가 업데이트 되었을 때와 폐강되었을 때가 다른데, 자세한 예는 역시 위 response 예제들을 참고해주세요. `LECTURE` 타입에는 `timetable_id`가 추가됩니다.
+### `LECTURE` 타입
+`LECTURE` 타입의 경우 위 `COURSEBOOK` 타입과 유사합니다.
+```json
+{
+  "lecture": {
+    ".."
+  },
+  "timetable_id": ".."
+}
+```
+강의가 업데이트 되었을 때와 폐강되었을 때가 다른데, 자세한 예는 역시 위 response 예제들을 참고해주세요. `LECTURE` 타입에는 `timetable_id`가 추가됩니다.
