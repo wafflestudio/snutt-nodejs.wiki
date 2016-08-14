@@ -10,3 +10,5 @@
  * [[Timetable|API Timetable]]
  * [[Notification|API Notification]]
  * [[User|API User]]
+* Client (for ver 2.0)
+ * [[StoryBoard|Client StoryBoard]]
