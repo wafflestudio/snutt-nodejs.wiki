@@ -19,3 +19,15 @@
   }
 ]
 ```
+
+## GET course_books/recent
+가장 최근 학기의 수강편람을 불러옵니다.
+
+### Output (Example)
+```json
+{
+  "_id": "578ce7342d083d87714004bc",
+  "semester": 4,
+  "year": 2015
+}
+```
