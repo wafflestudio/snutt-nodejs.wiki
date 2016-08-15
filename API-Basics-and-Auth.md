@@ -9,6 +9,21 @@ name | description
 x-access-apikey | app마다 주어지는 고유한 api key입니다. 서버 관리자에게 문의하세요. 모든 api에 필수입니다.
 x-access-token | 로그인 시 주어지는 토큰입니다. `/course_books`, `/search_query`, `/tags`, `/app_version`을 제외한 api에 필수입니다.
 
+에러 발생 시 `errcode`를 반환합니다.
+
+```json
+{
+  "errcode": 1,
+  "message": "Failed to authenticate token."
+}
+```
+
+errcode | description
+------ | ----
+0x0000 | API Key가 올바르지 않습니다.
+0x0001 | 토큰이 올바르지 않습니다.
+0x0002 | 로그인이 필요하지만 토큰이 주어지지 않았습니다.
+
 ***
 ## GET app_version/
 API Key를 분석하여 서버에 등록된 애플리케이션 버전을 반환합니다.
