@@ -10,13 +10,13 @@
 }
 ```
 ***
-## POST user/attach_fb
+## POST user/facebook
 페이스북 계정을 연결합니다.
 ### Input
 
 Name | Description | Example
 ---- | ----------- | -------
-fb_name | 페이스북 이름 | `John`
+fb_id | 페이스북 id |
 fb_token | 페이스북 Access 토큰 |
 
 ### Output
@@ -27,7 +27,7 @@ fb_token | 페이스북 Access 토큰 |
 }
 ```
 ***
-## POST user/detach_fb
+## DELETE user/facebook
 기존 페이스북 계정 연동을 해제합니다. ID 계정이 아니라면 해제할 수 없습니다.
 
 ### Output
@@ -39,7 +39,7 @@ fb_token | 페이스북 Access 토큰 |
 ```
 
 ***
-## GET user/status_fb
+## GET user/facebook
 페이스북 계정 연동 상태를 반환합니다.
 
 ### Output
