@@ -112,3 +112,13 @@ registration_id | Google Firebase Registration ID |
   "message": "ok"
 }
 ```
+***
+## DELETE user/account
+회원 탈퇴 ㅠ
+
+### Output
+```json
+{
+  "message": "ok"
+}
+```
