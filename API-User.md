@@ -9,6 +9,54 @@
   "email": "abcd@gmail.com"
 }
 ```
+## PUT user/info
+유저 정보를 수정합니다.
+
+### Input
+입력하지 않거나 null 값이면 수정되지 않습니다.
+
+Name | Description | Example
+---- | ----------- | -------
+email | 이메일 |
+
+### Output (Example)
+```json
+{
+  "message": "ok"
+}
+```
+***
+## PUT user/password
+비밀번호를 변경합니다. Register와 똑같은 규칙을 가집니다.
+### Input
+Name | Description | Example
+---- | ----------- | -------
+password | 비밀번호 |
+
+### Output
+갱신된 토큰을 반환합니다.
+```json
+{
+  "token": "..."
+}
+```
+***
+## POST user/password
+현재 local_id가 없는 계정에서 새로 local_id를 생성합니다. Register와 똑같은 규칙을 가집니다.
+### Input
+
+Name | Description | Example
+---- | ----------- | -------
+id | id |
+passoword | password |
+
+### Output
+갱신된 토큰을 반환합니다.
+```json
+{
+  "token": "..."
+}
+```
 ***
 ## POST user/facebook
 페이스북 계정을 연결합니다.
@@ -47,5 +95,20 @@ fb_token | 페이스북 Access 토큰 |
 {
   "name": "John Smith",
   "attached": true
+}
+```
+***
+## POST user/device
+Notification을 위한 Device ID를 추가합니다.
+### Input
+
+Name | Description | Example
+---- | ----------- | -------
+registration_id | Google Firebase Registration ID |
+
+### Output
+```json
+{
+  "message": "ok"
 }
 ```
