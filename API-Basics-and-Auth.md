@@ -77,7 +77,7 @@ password | 비밀번호 | `abc1234`
 
 name | description | example
 ---- | ---- | ----
-fb_name | 페이스북 이름 | `John Smith`
+fb_id | 페이스북 id |
 fb_token | Access token |
 
 ### Output
