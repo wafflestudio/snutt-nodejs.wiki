@@ -113,6 +113,21 @@ registration_id | Google Firebase Registration ID |
 }
 ```
 ***
+## DELETE user/device
+Notification을 위한 Device ID를 제거합니다.
+### Input
+
+Name | Description | Example
+---- | ----------- | -------
+registration_id | Google Firebase Registration ID |
+
+### Output
+```json
+{
+  "message": "ok"
+}
+```
+***
 ## DELETE user/account
 회원 탈퇴 ㅠ
 
