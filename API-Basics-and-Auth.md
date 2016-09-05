@@ -58,7 +58,8 @@ password | 비밀번호 | `abc1234`
 
 ***
 ## POST auth/login_local/
-페이스북이 아닌 로컬 계정으로 로그인합니다. `application/x-www-form-urlencoded` 콘텐트 타입을 이용합니다.
+페이스북이 아닌 로컬 계정으로 로그인합니다. 
+`application/x-www-form-urlencoded` 콘텐트 타입을 이용합니다.
 
 name | description | example
 ---- | ---- | ----
