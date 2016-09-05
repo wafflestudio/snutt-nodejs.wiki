@@ -4,7 +4,7 @@
 강의 검색은 search query를 이용하세요.
 
 ### Output (Example)
-목록을 반환
+목록을 가장 최근학기 순으로 반환.
 ```json
 [
   {
