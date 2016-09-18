@@ -7,6 +7,8 @@
   "regDate": "2016-08-06T04:38:10.852Z",
   "notificationCheckedAt": "2016-08-06T04:38:10.852Z",
   "email": "abcd@gmail.com"
+  "local_id": "abcd1234"
+  "fb_name": "John Smith"
 }
 ```
 ## PUT user/info
@@ -31,7 +33,8 @@ email | 이메일 |
 ### Input
 Name | Description | Example
 ---- | ----------- | -------
-password | 비밀번호 |
+new_password | 새 비밀번호 |
+old_password | 기존 비밀번호 |
 
 ### Output
 갱신된 토큰을 반환합니다.
