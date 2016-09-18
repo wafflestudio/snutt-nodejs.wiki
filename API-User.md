@@ -6,8 +6,8 @@
   "isAdmin": false,
   "regDate": "2016-08-06T04:38:10.852Z",
   "notificationCheckedAt": "2016-08-06T04:38:10.852Z",
-  "email": "abcd@gmail.com"
-  "local_id": "abcd1234"
+  "email": "abcd@gmail.com",
+  "local_id": "abcd1234",
   "fb_name": "John Smith"
 }
 ```
