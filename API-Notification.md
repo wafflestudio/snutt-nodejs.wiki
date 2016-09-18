@@ -105,7 +105,7 @@ explicit | (Optional) 값에 관계없이 set되면 마지막 알림 체크 시�
 개수를 반환
 ```json
 {
-  count: 7
+  "count": 7
 }
 ```
 
