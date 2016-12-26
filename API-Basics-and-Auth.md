@@ -23,6 +23,7 @@ errcode | description
 0x0000 | API Key가 올바르지 않습니다.
 0x0001 | 토큰이 올바르지 않습니다.
 0x0002 | 로그인이 필요하지만 토큰이 주어지지 않았습니다.
+0x0003 | Admin 권한이 필요합니다.
 
 ***
 ## GET app_version/
