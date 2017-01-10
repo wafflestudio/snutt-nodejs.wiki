@@ -3,6 +3,7 @@
 * [[Conventions & License]]
 * [[서버 시작 및 수강편람 업데이트]]
 * API List (for express branch)
+ * [[Error Codes]]
  * [[Basics and Authentication|API Basics and Auth]]
  * [[Coursebook|API Coursebook]]
  * [[Search Query|API Search Query]]
