@@ -28,6 +28,8 @@ errcode| decimal | error name   | description
 0x3007 | 12295 | NOT_LOCAL_ACCOUNT | 등록된 ID와 password가 없습니다.
 0x3008 | 12296 | NOT_FB_ACCOUNT | 연결된 페이스북 계정이 없습니다.
 0x3009 | 12297 | FB_ID_WITH_SOMEONE_ELSE | 이 FB ID는 다른 계정에 연결되어 있습니다.
+0x300A | 12298 | WRONG_SEMESTER | 강의와 timetable의 학기가 맞지 않습니다.
+0x300B | 12299 | NOT_CUSTOM_LECTURE | 강의가 custom lecture가 아닙니다.
 0x4000 | 16384 | TAG_NOT_FOUND | Tag를 찾을 수 없습니다.
 0x4001 | 16385 | TIMETABLE_NOT_FOUND | Timetable을 찾을 수 없습니다.
 0x4002 | 16386 | LECTURE_NOT_FOUND | Lecture를 찾을 수 없습니다.
