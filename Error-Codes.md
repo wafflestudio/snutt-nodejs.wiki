@@ -7,7 +7,7 @@ errcode| decimal | error name   | description
 0x1003 | 4099 | NOT_ENOUGH_TO_CREATE_TIMETABLE | 연도, 학기, 혹은 Timetable 이름이 주어지지 않았습니다.
 0x1004 | 4100 | NO_LECTURE_INPUT | 강의 객체가 주어지지 않았습니다.
 0x1005 | 4101 | NO_LECTURE_ID | 강의 객체에 id 속성이 없습니다.
-0x1006 | 4102 | ATTEMPT_TO_MODIFY_IDENTITIY | Course number 혹은 lecture number는 수정할 수 없습니다.
+0x1006 | 4102 | ATTEMPT_TO_MODIFY_IDENTITY | Course number 혹은 lecture number는 수정할 수 없습니다.
 0x1007 | 4103 | NO_TIMETABLE_TITLE | Timetable 이름이 주어지지 않았습니다.
 0x1008 | 4104 | NO_REGISTRATION_ID | Registration ID가 주어지지 않았습니다.
 0x2000 | 8192 | WRONG_API_KEY | API key가 올바르지 않습니다.
