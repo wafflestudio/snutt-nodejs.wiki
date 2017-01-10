@@ -32,6 +32,17 @@ API Key를 분석하여 서버에 등록된 애플리케이션 버전을 반환�
 ```
 
 ***
+## POST auth/request_temp/
+임시 계정을 발급합니다.
+
+### Output
+```json
+{
+  "token" : "..."
+}
+```
+
+***
 ## POST auth/register_local/
 페이스북이 아닌 로컬 계정으로 회원가입합니다.
 
