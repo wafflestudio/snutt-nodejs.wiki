@@ -82,8 +82,16 @@ title | 새 테이블 이름 | `'나의 테이블'`
 
 실패시 500
 ***
+## POST tables/:timetable_id/lecture/:lecture_id
+Search query에서 찾은 강의를 테이블에 삽입합니다.
+
+### Output
+삽입된 lecture가 포함된 테이블 객체를 반환합니다. 위 `GET tables/:id/` 참고.
+
+실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지
+***
 ## POST tables/:id/lecture/
-테이블에 강의를 삽입합니다.
+테이블에 custom 강의를 삽입합니다.
 
 name | description | example
 ---- | ---- | ----
