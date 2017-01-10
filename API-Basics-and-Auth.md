@@ -13,17 +13,11 @@ x-access-token | 로그인 시 주어지는 토큰입니다. `/course_books`, `/
 
 ```json
 {
-  "errcode": 1,
+  "errcode": 8193,
   "message": "Failed to authenticate token."
 }
 ```
 
-errcode | description
------- | ----
-0x0000 | API Key가 올바르지 않습니다.
-0x0001 | 토큰이 올바르지 않습니다.
-0x0002 | 로그인이 필요하지만 토큰이 주어지지 않았습니다.
-0x0003 | Admin 권한이 필요합니다.
 
 ***
 ## GET app_version/
