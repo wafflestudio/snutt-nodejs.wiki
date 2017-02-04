@@ -90,7 +90,7 @@ Search query에서 찾은 강의를 테이블에 삽입합니다.
 
 실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지
 ***
-## POST tables/:id/lecture/
+## POST tables/:timetable_id/lecture/
 테이블에 custom 강의를 삽입합니다.
 
 name | description | example
