@@ -99,7 +99,7 @@ lecture | json object of lecture to add |
 ### Output
 삽입된 lecture가 포함된 테이블 객체를 반환합니다. 위 `GET tables/:id/` 참고.
 
-실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지
+수강편람의 강의를 넣으려고 시도하는 등 실패시 에러 상태코드(404, 500)와 함께 해당하는 에러메세지
 ***
 ## PUT tables/:table_id/lecture/:lecture_id
 테이블에 있는 강의를 업데이트합니다.
