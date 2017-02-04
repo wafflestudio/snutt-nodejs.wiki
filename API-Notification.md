@@ -115,11 +115,12 @@ explicit | (Optional) 값에 관계없이 set되면 마지막 알림 체크 시�
 
 Type | Number | Description
 ---- | ------ | -----------
-NORMAL | 0 | `detail`이 null인 일반 텍스트 알림입니다.
-COURSEBOOK | 1 | 수강편람이 업데이트 되었을 때 모든 유저에게 전송되는 전역 알림입니다.
+NORMAL | 0 | `detail`이 null인 일반 텍스트 알림입니다(홍보 등).
+COURSEBOOK | 1 | 수강편람이 업데이트 되었을 때 모든 유저에게 전송되는 전역 알림입니다(eg.17년 1학기 수강편람이 새로 나왔습니다).
 LECTURE | 2 | 내 시간표에 있는 강좌가 업데이트가 되었을 때 강의별로 전송되는 개인 알림입니다.
 
-각 타입 별로 `detail` 필드에는 다른 값이 저장되어 있습니다. `NORMAL` 타입은 `detail`이 null입니다.
+각 타입 별로 `detail` 필드에는 다른 값이 저장되어 있습니다. `NORMAL` 타입은 `detail`이 null입니다.  
+'COURSEBOOK' 타입의 `detail`는 삭제될 예정입니다.
 
 ### `COURSEBOOK` 타입
 ```json
