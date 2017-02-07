@@ -3,8 +3,6 @@
 
 ### Input
 Field name | example
-========== | =======
+---------- | -------
 email      | `"mackpie@gmail.com"`
 message    | `"디자인이 구려요"`
-
-```
