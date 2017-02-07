@@ -31,3 +31,16 @@
   "year": 2015
 }
 ```
+
+## GET course_books/official
+sugang.snu.co.kr의 강의계획서 주소를 얻습니다.
+
+### Input (Example)
+Query: `?year=2017&semester=1&course_number=4190.210&lecture_number=001`
+
+### Output (Example)
+```json
+{
+  "url": "http://sugang.snu.ac.kr/sugang/cc/cc103.action?openSchyy=2017&openShtmFg=U000200001&openDetaShtmFg=U000300001&sbjtCd=4190.210&ltNo=001&sbjtSubhCd=000"
+}
+```
