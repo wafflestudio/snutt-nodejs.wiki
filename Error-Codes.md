@@ -10,6 +10,7 @@ errcode| decimal | error name   | description
 0x1006 | 4102 | ATTEMPT_TO_MODIFY_IDENTITY | Course number 혹은 lecture number는 수정할 수 없습니다.
 0x1007 | 4103 | NO_TIMETABLE_TITLE | Timetable 이름이 주어지지 않았습니다.
 0x1008 | 4104 | NO_REGISTRATION_ID | Registration ID가 주어지지 않았습니다.
+0x1009 | 4105 | INVALID_TIMEMASK | Timemask가 json과 맞지 않거나 올바르지 않습니다.
 0x2000 | 8192 | WRONG_API_KEY | API key가 올바르지 않습니다.
 0x2001 | 8193 | NO_USER_TOKEN | 로그인이 필요하지만 user token이 주어지지 않았습니다.
 0x2002 | 8194 | WRONG_USER_TOKEN | 잘못된 user token입니다.
@@ -30,6 +31,9 @@ errcode| decimal | error name   | description
 0x3009 | 12297 | FB_ID_WITH_SOMEONE_ELSE | 이 FB ID는 다른 계정에 연결되어 있습니다.
 0x300A | 12298 | WRONG_SEMESTER | 강의와 timetable의 학기가 맞지 않습니다.
 0x300B | 12299 | NOT_CUSTOM_LECTURE | 강의가 custom lecture가 아닙니다.
+0x300C | 12300 | LECTURE_TIME_OVERLAP | 강의 시간이 서로 겹칩니다.
+0x300D | 12301 | IS_CUSTOM_LECTURE | 강의가 custom lecture입니다.
 0x4000 | 16384 | TAG_NOT_FOUND | Tag를 찾을 수 없습니다.
 0x4001 | 16385 | TIMETABLE_NOT_FOUND | Timetable을 찾을 수 없습니다.
 0x4002 | 16386 | LECTURE_NOT_FOUND | Lecture를 찾을 수 없습니다.
+0x4003 | 16387 | REF_LECTURE_NOT_FOUND | 편람 상의 lecture를 찾을 수 없습니다.
