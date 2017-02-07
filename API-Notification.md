@@ -84,10 +84,9 @@ COURSEBOOK | 1 | 수강편람이 추가되었을 때 모든 유저에게 전송�
 LECTURE_UPDATE | 2 | 내 시간표에 있는 강좌가 업데이트되었을 때 강의별로 전송되는 개인 알림입니다.
 LECTURE_REMOVE | 3 | 내 시간표에 있는 강좌가 삭제되었을 때 강의별로 전송되는 개인 알림입니다.
 
-각 타입 별로 `detail` 필드에는 다른 값이 저장되어 있습니다. `NORMAL`과 'COURSEBOOK' 타입은 `detail`이 null입니다.
+각 타입 별로 `detail` 필드에는 다른 값이 저장되어 있습니다. `NORMAL`과 `COURSEBOOK` 타입은 `detail`이 null입니다.
 
-### `LECTURE_UPDATE` & 'LECTURE_REMOVE' 타입
-`LECTURE` 타입의 경우 위 `COURSEBOOK` 타입과 유사합니다.
+### `LECTURE_UPDATE` & `LECTURE_REMOVE` 타입
 ```json
 {
   "lecture": {
@@ -96,4 +95,4 @@ LECTURE_REMOVE | 3 | 내 시간표에 있는 강좌가 삭제되었을 때 강�
   "timetable_id": ".."
 }
 ```
-강의가 업데이트 되었을 때와 폐강되었을 때가 다른데, 자세한 예는 위 response 예제들을 참고해주세요. `LECTURE` 타입에는 `timetable_id`가 추가됩니다. 강의 업데이트되었으나 시간이 겹쳐 삭제되었을 때엔, LECTURE_REMOVE 타입입니다.
+`timetable_id`가 추가됩니다. 강의가 업데이트 되었을 때와 폐강되었을 때가 다른데, 자세한 예는 위 response 예제들을 참고해주세요. 강의 업데이트되었으나 시간이 겹쳐 삭제되었을 때엔, `LECTURE_REMOVE` 타입입니다.
