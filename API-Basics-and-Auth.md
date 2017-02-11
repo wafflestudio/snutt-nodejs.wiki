@@ -18,6 +18,19 @@ x-access-token | 로그인 시 주어지는 토큰입니다. `/course_books`, `/
 }
 ```
 
+***
+## GET terms_of_service/
+이용약관
+
+### Output
+HTML
+
+***
+## GET privacy_policy/
+개인정보취급방침
+
+### Output
+HTML
 
 ***
 ## GET app_version/
