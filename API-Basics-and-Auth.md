@@ -1,5 +1,4 @@
 # APIs
-모든 API url 앞에는 `/api/` prefix
 
 ## Authentication
 헤더에 다음 정보를 추가하여야 합니다.
