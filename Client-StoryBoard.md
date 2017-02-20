@@ -35,3 +35,8 @@
 2. 저장된 table id 및 json 을 날린다 -> 다른 아이디로 로그인시 예전 정보가 보이면 안됨.
 3. firebase 에서 디바이스 등록을 해지한다. (아직 확인 안해봄)
 4. facebook으로 연동 혹은 로그인이 되어 있다면, facebook sdk에서 logout 한다.
+
+# 페이스북 연동 끊기
+
+1. local_id 가 있는 경우에만 가능.
+2. 연동을 끊고 facebook sdk에서 (logout? or 계정인증 취소?) 한다.
