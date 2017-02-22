@@ -46,11 +46,7 @@
 로그인 시
 - 발급된 device token을 서버에 등록시킨다.
 
-로그아웃 시
-- 발급된 device token을 서버에서 삭제한다.
-- firebase instance ID 삭제 
-
-SNUTT 자체 토큰 revoke 시
+로그아웃, 회원탈퇴, SNUTT 자체 토큰 revoke 시
 - 발급된 device token을 서버에서 삭제한다.
 - firebase instance ID 삭제 
 
