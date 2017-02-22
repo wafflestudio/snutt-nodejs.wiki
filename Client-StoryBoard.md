@@ -40,3 +40,18 @@
 
 1. local_id 가 있는 경우에만 가능.
 2. 연동을 끊고 facebook sdk에서 (logout? or 계정인증 취소?) 한다.
+
+# Firebase 
+
+로그인 시
+- 발급된 device token을 서버에 등록시킨다.
+
+로그아웃 시
+- 발급된 device token을 서버에서 삭제한다.
+- firebase instance ID 삭제 
+
+SNUTT 자체 토큰 revoke 시
+- 발급된 device token을 서버에서 삭제한다.
+- firebase instance ID 삭제 
+
+
