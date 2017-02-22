@@ -33,7 +33,7 @@
 
 1. 저장된 토큰을 날린다. (set null)
 2. 저장된 table id 및 json 을 날린다 -> 다른 아이디로 로그인시 예전 정보가 보이면 안됨.
-3. firebase 에서 디바이스 등록을 해지한다. (아직 확인 안해봄)
+3. firebase 에서 디바이스 등록을 해지 및 firebase 인스턴스 ID를 삭제한다. (삭제 시 토큰이 revoke 되어, 예전 토큰은 invalidate 된다)
 4. facebook으로 연동 혹은 로그인이 되어 있다면, facebook sdk에서 logout 한다.
 
 # 페이스북 연동 끊기
