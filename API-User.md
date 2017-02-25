@@ -116,6 +116,15 @@ registration_id | Google Firebase Registration ID |
 }
 ```
 ***
+## POST user/device/:registration_id
+Notification을 위한 Device ID를 추가합니다.
+### Output
+```json
+{
+  "message": "ok"
+}
+```
+***
 ## DELETE user/device
 Notification을 위한 Device ID를 제거합니다.
 ### Input
@@ -123,6 +132,16 @@ Notification을 위한 Device ID를 제거합니다.
 Name | Description | Example
 ---- | ----------- | -------
 registration_id | Google Firebase Registration ID |
+
+### Output
+```json
+{
+  "message": "ok"
+}
+```
+***
+## DELETE user/device/registration_id
+Notification을 위한 Device ID를 제거합니다.
 
 ### Output
 ```json
