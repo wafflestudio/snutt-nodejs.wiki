@@ -39,18 +39,6 @@ HTML
 HTML
 
 ***
-## GET app_version/
-API Key를 분석하여 서버에 등록된 애플리케이션 버전을 반환합니다.
-
-### Output
-200 코드와 함께
-```json
-{
-  "version" : "1.0.0"
-}
-```
-
-***
 ## POST auth/request_temp/
 임시 계정을 발급합니다.
 
