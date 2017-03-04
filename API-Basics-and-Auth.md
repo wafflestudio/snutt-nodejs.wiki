@@ -32,6 +32,13 @@ HTML
 HTML
 
 ***
+## GET member/
+개발자 정보
+
+### Output
+HTML
+
+***
 ## GET app_version/
 API Key를 분석하여 서버에 등록된 애플리케이션 버전을 반환합니다.
 
