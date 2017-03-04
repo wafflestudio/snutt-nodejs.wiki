@@ -51,7 +51,7 @@ old_password | 기존 비밀번호 |
 Name | Description | Example
 ---- | ----------- | -------
 id | id |
-passoword | password |
+password | password |
 
 ### Output
 갱신된 토큰을 반환합니다.
