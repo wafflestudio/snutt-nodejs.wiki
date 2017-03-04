@@ -140,7 +140,7 @@ registration_id | Google Firebase Registration ID |
 }
 ```
 ***
-## DELETE user/device/registration_id
+## DELETE user/device/:registration_id
 Notification을 위한 Device ID를 제거합니다.
 
 ### Output
