@@ -65,7 +65,8 @@ email | 이메일 (optional) | 'snutt@gmail.com'
 200 코드와 함께
 ```json
 {
-  "message" : "ok"
+  "message" : "ok",
+  "token" : "..."
 }
 ```
 다시 로그인하여 토큰을 받아야합니다.
