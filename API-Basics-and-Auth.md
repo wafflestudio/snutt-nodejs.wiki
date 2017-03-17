@@ -57,6 +57,7 @@ HTML
     { fg: "#5249D7", bg: "#DBD9FD"},
     { fg: "#E27B35", bg: "#FFDAB7"}
   ]
+}
 ```
 
 ***
