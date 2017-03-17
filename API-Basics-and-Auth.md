@@ -59,6 +59,7 @@ name | description | example
 ---- | ---- | ----
 id | 유저 아이디 | `snutt`
 password | 비밀번호 | `abc1234`
+email | 이메일 (optional) | 'snutt@gmail.com'
 
 ### Output
 200 코드와 함께
