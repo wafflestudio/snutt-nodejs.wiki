@@ -69,7 +69,6 @@ email | 이메일 (optional) | 'snutt@gmail.com'
   "token" : "..."
 }
 ```
-다시 로그인하여 토큰을 받아야합니다.
 
 ***
 ## POST auth/login_local/
