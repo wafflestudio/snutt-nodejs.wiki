@@ -5,7 +5,7 @@
 
 name | description
 ---- | ----
-x-access-apikey | app마다 주어지는 고유한 api key입니다. 서버 관리자에게 문의 바람. `/terms_of_service`, `/privacy_policy`, `/members`를 제외한 api에 필수
+x-access-apikey | app마다 주어지는 고유한 api key입니다. 서버 관리자에게 문의 바람. `/terms_of_service`, `/privacy_policy`, `/member`를 제외한 api에 필수
 x-access-token | 로그인 시 주어지는 토큰입니다. `/course_books`, `/search_query`, `/tags`, `/app_version`을 제외한 api에 필수입니다.
 
 에러 발생 시 `errcode`를 반환합니다.
