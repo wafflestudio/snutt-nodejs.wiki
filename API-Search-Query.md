@@ -13,7 +13,7 @@ academic_year | Optional. 학년 배열 | `["3학년", "4학년"]`
 instructor | Optional. 강사 배열 | `["하순회", "엄현상"]`
 department | Optional. 학과 배열 | `["컴퓨터공학부", "국어교육과"]`
 category | Optional. 교양영역 배열 | `["문화와 예술", "체육"]`
-time_mask | Optional. 시간 검색. 32bit signed int 6개의 배열을 받습니다. 각 entry는 30bit 길이의 non-negative numeric bitmask입니다. 첫번째 원소가 월요일이고 마지막 원소는 토요일입니다. MSB가 0교시이며 2bit가 1시간입니다. **Exact match가 아닌 해당 mask 안에 있는 강의를 검색합니다.**| 화요일과 목요일, 각 13교시부터 1시간 동안 진행할 때 `[0, 12, 0, 12, 0, 0]`
+time_mask | Optional. 시간 검색. 32bit signed int 7개의 배열을 받습니다. 각 entry는 30bit 길이의 non-negative numeric bitmask입니다. 첫번째 원소가 월요일이고 마지막 원소는 일요일입니다. MSB가 0교시이며 2bit가 1시간입니다. **Exact match가 아닌 해당 mask 안에 있는 강의를 검색합니다.**| 화요일과 목요일, 각 13교시부터 1시간 동안 진행할 때 `[0, 12, 0, 12, 0, 0, 0]`
 offset | Pagination offset. Default = 0 | `0`
 limit | Pagination limit. Default = 20 | `20`
 ### Sample Input
