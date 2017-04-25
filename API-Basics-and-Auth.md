@@ -42,7 +42,7 @@ HTML
 ## GET colors/
 **Deprecated**: `legacy` 색상 목록을 불러옵니다.
 
-### Output (Example)
+### Output
 ```json
 {
   "message": "ok",
@@ -67,7 +67,7 @@ HTML
 * legacy
 * pastel : `legacy`와 같음
 
-### Output (Example)
+### Output of `legacy`
 ```json
 {
   "message": "ok",
