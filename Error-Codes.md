@@ -40,3 +40,4 @@ errcode| decimal | error name   | description
 0x4002 | 16386 | LECTURE_NOT_FOUND | Lecture를 찾을 수 없습니다.
 0x4003 | 16387 | REF_LECTURE_NOT_FOUND | 편람 상의 lecture를 찾을 수 없습니다.
 0x4004 | 16388 | USER_NOT_FOUND | (서버 내부 전용) 유저를 찾을 수 없습니다.
+0x4005 | 16389 | COLORLIST_NOT_FOUND | 색상 목록을 찾을 수 없습니다.
