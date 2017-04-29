@@ -12,6 +12,7 @@ errcode| decimal | error name   | description
 0x1008 | 4104 | NO_REGISTRATION_ID | Registration ID가 주어지지 않았습니다.
 0x1009 | 4105 | INVALID_TIMEMASK | Timemask가 json과 맞지 않거나 올바르지 않습니다.
 0x100A | 4106 | INVALID_COLOR | Color 문자열이 올바른 hex 색상이 아닙니다. 올바른 색상) `"#FFFFFF"`
+0x100B | 4107 | NO_LECTURE_TITLE | Lecture에 title을 넣어주세요.
 0x2000 | 8192 | WRONG_API_KEY | API key가 올바르지 않습니다.
 0x2001 | 8193 | NO_USER_TOKEN | 로그인이 필요하지만 user token이 주어지지 않았습니다.
 0x2002 | 8194 | WRONG_USER_TOKEN | 잘못된 user token입니다.
