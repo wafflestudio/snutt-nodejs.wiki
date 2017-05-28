@@ -66,6 +66,7 @@ HTML
 색상 목록을 불러옵니다. 현재 구현된 색상은 다음과 같습니다.
 * legacy
 * pastel : `legacy`와 같음
+* vivid9_ios
 
 ### Output of `legacy`
 ```json
