@@ -8,6 +8,7 @@
  * [[Basics and Authentication|API Basics and Auth]]
  * [[Coursebook|API Coursebook]]
  * [[Search Query|API Search Query]]
+ * [[Colors|API Colors]]
  * [[Tags|API Tags]]
  * [[Timetable|API Timetable]]
  * [[Notification|API Notification]]
