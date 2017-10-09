@@ -46,7 +46,8 @@ HTML
 ### Output
 ```json
 {
-  "token" : "..."
+  "token" : "...",
+  "user_id" : "..."
 }
 ```
 
@@ -67,7 +68,8 @@ email | 이메일 (optional) | 'snutt@gmail.com'
 ```json
 {
   "message" : "ok",
-  "token" : "..."
+  "token" : "...",
+  "user_id" : "..."
 }
 ```
 
@@ -84,7 +86,8 @@ password | 비밀번호 | `abc1234`
 ### Output
 ```json
 {
-  "token" : "..."
+  "token" : "...",
+  "user_id" : "..."
 }
 ```
 ***
@@ -99,7 +102,8 @@ fb_token | Access token |
 ### Output
 ```json
 {
-  "token" : "..."
+  "token" : "...",
+  "user_id" : "..."
 }
 ```
 
