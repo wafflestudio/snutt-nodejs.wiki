@@ -102,3 +102,19 @@ fb_token | Access token |
   "token" : "..."
 }
 ```
+
+***
+## POST auth/logout/
+기기를 강제로 로그아웃합니다. 제 3자에 의해 토큰이 변경되었을 때, 초기화하기 위해 사용합니다.
+
+name | description | example
+---- | ---- | ----
+user_id | Mongo Object Id |
+registration_id | Firebase Registration Id (Device Id) |
+
+### Output
+```json
+{
+  "message" : "ok"
+}
+```
