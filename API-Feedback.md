@@ -4,5 +4,5 @@
 ### Input
 Field name | example
 ---------- | -------
-email      | `"mackpie@gmail.com"`
-message    | `"디자인이 구려요"`
+email      | `"user@example.com"`
+message    | `"너무너무 좋아요"`
