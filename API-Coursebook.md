@@ -23,6 +23,8 @@
 ## GET course_books/recent
 가장 최근 학기의 수강편람을 불러옵니다.
 
+**_유저가 로그인되어있다면 [[https://github.com/wafflestudio/snutt/wiki/API-Timetable#get-tablesrecent]]를 사용하기 바랍니다._**
+
 ### Output (Example)
 ```json
 {
