@@ -4,7 +4,7 @@
 * pastel : `legacy`와 같음
 * vivid_ios
 
-### Output of `legacy`
+### Output of `colors/legacy`
 ```json
 {
   "message": "ok",
