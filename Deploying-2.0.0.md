@@ -47,3 +47,51 @@ SHELL=/bin/bash
 # m h dom mon dow command
 0 18 * * * /home/snutt/snutt_cronjob.sh
 ```
+
+## Nginx Configuration
+```nginx
+server {
+	# listen 80 default_server;
+	# listen [::]:80 default_server;
+
+	listen 443 ssl default_server;
+	listen [::]:443 ssl default_server;
+
+	ssl_certificate /etc/letsencrypt/live/api.snutt.kr/fullchain.pem;
+	ssl_certificate_key /etc/letsencrypt/live/api.snutt.kr/privkey.pem;
+
+	root /home/snutt/snutt;
+
+	# Add index.php to the list if you are using PHP
+	index index.html index.htm index.nginx-debian.html;
+
+	server_name api.snutt.kr;
+
+	# certbot authentication
+	location /.well-known/acme-challenge/ {
+		try_files $uri =404;
+	}
+
+	location /robots.txt {
+		try_files $uri =404;
+	}
+
+	location /v1/ {
+		proxy_set_header X-Real-IP $remote_addr;
+		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+		proxy_set_header Host $http_host;
+		proxy_set_header X-NginX-Proxy true;
+
+		proxy_pass http://localhost:12000/;
+		proxy_redirect off;
+	}
+
+}
+
+server {
+	listen 80;
+	listen [::]:80;
+	server_name api.snutt.kr;
+	return 301 https://$host$request_uri;
+}
+```
