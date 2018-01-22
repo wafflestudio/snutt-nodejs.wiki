@@ -37,9 +37,9 @@ $ node ~/snutt/batch/coursebook/main
 
 ```bash
 #!/bin/bash
-node /home/snutt/snutt/batch/coursebook/main
-node /home/snutt/snutt/batch/prune_log/main
-node /home/snutt/snutt/batch/feedback2github
+node /home/snutt/snutt/dist/batch/coursebook
+node /home/snutt/snutt/dist/batch/prune_log
+node /home/snutt/snutt/dist/batch/feedback2github
 ```
 
 crontab에서 쉘이 bash로 설정되어 있는지 확인하세요. 위 스크립트가 `~/snutt_cronjob.sh`일 때 실행 권한을 부여한 후 아래와 같이 설정하세요.
