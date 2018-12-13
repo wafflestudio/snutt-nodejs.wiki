@@ -1,4 +1,7 @@
-
+```
+WARNING!!
+아래 내용은 예전에 작성된 내용이라 현재 작동하지 않을 수 있습니다.
+```
 ## Requirements
 * mongodb >= 2.6
 * node >= 4.2
