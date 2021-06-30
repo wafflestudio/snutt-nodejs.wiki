@@ -21,8 +21,14 @@
 ```
 ***
 ## POST tables/
-테이블을 새로 생성합니다.
+테이블을 새로 생성합니다. POST tables/?source=10처럼 source가 있는 경우 테이블을 복사합니다.
 
+### query params
+name | description | example
+---- | ---- | ----
+source | copy할 원본 table의 id | `10`
+
+### body
 name | description | example
 ---- | ---- | ----
 year | 연도 | `2016`
@@ -33,6 +39,7 @@ title | 테이블 이름 | `'나의 테이블'`
 유저가 가진 테이블 목록을 반환합니다. 위 `GET tables/` 참고.
 실패시 적절한 http status code와 함께 `{ errcode: string, message: string }`
 ***
+
 ## GET tables/:id/
 해당 테이블의 정보를 반환합니다.
 ### Output
