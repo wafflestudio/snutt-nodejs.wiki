@@ -23,10 +23,18 @@
 ## POST tables/
 테이블을 새로 생성합니다. POST tables/?source=10처럼 source가 있는 경우 테이블을 복사합니다.
 
-### query params
-name | description | example
----- | ---- | ----
-source | copy할 원본 table의 id | `10`
+
+***
+
+_2021/7/24_
+
+### query params**
+name | description | example**
+---- | ---- | ----**
+source | copy할 원본 table의 id | `10`**
+
+
+***
 
 ### body
 name | description | example
