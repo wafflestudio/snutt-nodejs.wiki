@@ -131,3 +131,51 @@ Notification을 위한 Device ID를 제거합니다.
   "message": "ok"
 }
 ```
+
+
+## POST /email/verification
+이메일 인증코드 발송
+
+### Input
+입력하지 않거나 null 값이면 수정되지 않습니다.
+
+Name | Description | Example
+---- | ----------- | -------
+email | 이메일 |
+
+### Output
+```json
+{
+  "message": "ok"
+}
+```
+
+
+## POST /email/verification/code
+이메일 인증코드 입력
+
+### Input
+입력하지 않거나 null 값이면 수정되지 않습니다.
+
+Name | Description | Example
+---- | ----------- | -------
+email | 이메일 |
+code | 입력받은 인증코드 |
+
+### Output
+```json
+{
+  "isUserEmailVerified": true (boolean)
+}
+```
+
+
+## GET /email/verification
+이메일 인증 상태 확인
+
+### Output
+```json
+{
+  "isUserEmailVerified": false (boolean)
+}
+```
