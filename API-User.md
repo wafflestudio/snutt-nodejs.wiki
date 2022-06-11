@@ -144,11 +144,15 @@ Name | Description | Example
 email | 이메일 |
 
 ### Output
+
 ```json
 {
   "message": "ok"
 }
 ```
+- 에러
+  - 이미 이메일 인증을 한 유저: 400
+  - 3분동안 너무 많은 인증 요청을 보내는 경우: 400 ( 마지막 요청 이후 3분이 지나야 정상 요청 )
 
 
 ## POST /email/verification/code
@@ -168,6 +172,8 @@ code | 입력받은 인증코드 |
   "is_user_email_verified": true (boolean)
 }
 ```
+- 에러
+  - 틀리거나 인증코드를 받지 않은 경우: 400
 
 
 ## GET /email/verification
