@@ -165,7 +165,7 @@ code | 입력받은 인증코드 |
 ### Output
 ```json
 {
-  "isUserEmailVerified": true (boolean)
+  "is_user_email_verified": true (boolean)
 }
 ```
 
@@ -176,6 +176,6 @@ code | 입력받은 인증코드 |
 ### Output
 ```json
 {
-  "isUserEmailVerified": false (boolean)
+  "is_user_email_verified": false (boolean)
 }
 ```
