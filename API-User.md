@@ -133,7 +133,7 @@ Notification을 위한 Device ID를 제거합니다.
 ```
 
 
-## POST /email/verification
+## POST user/email/verification
 이메일 인증코드 발송
 
 ### Input
@@ -155,7 +155,7 @@ email | 이메일 |
   - 3분동안 너무 많은 인증 요청을 보내는 경우: 400 ( 마지막 요청 이후 3분이 지나야 정상 요청 )
 
 
-## POST /email/verification/code
+## POST user/email/verification/code
 이메일 인증코드 입력
 
 ### Input
@@ -163,7 +163,6 @@ email | 이메일 |
 
 Name | Description | Example
 ---- | ----------- | -------
-email | 이메일 |
 code | 입력받은 인증코드 |
 
 ### Output
@@ -176,7 +175,7 @@ code | 입력받은 인증코드 |
   - 틀리거나 인증코드를 받지 않은 경우: 400
 
 
-## GET /email/verification
+## GET user/email/verification
 이메일 인증 상태 확인
 
 ### Output
