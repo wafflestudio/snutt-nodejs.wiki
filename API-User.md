@@ -168,7 +168,7 @@ code | 입력받은 인증코드 |
 ### Output
 ```json
 {
-  "is_user_email_verified": true (boolean)
+  "is_email_verified": true (boolean)
 }
 ```
 - 에러
@@ -181,6 +181,6 @@ code | 입력받은 인증코드 |
 ### Output
 ```json
 {
-  "is_user_email_verified": false (boolean)
+  "is_email_verified": false (boolean)
 }
 ```
