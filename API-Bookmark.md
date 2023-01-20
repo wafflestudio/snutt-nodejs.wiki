@@ -60,7 +60,7 @@ name | description | example
 lecture_id | 강좌 아이디 | `63c152573ef71d00162f65cf`
 
 ### Output
-empty
+`200 empty`
 
 ### 에러
 - 강의 존재하지 않음: 404, errorcode: 0x4003
@@ -76,7 +76,7 @@ name | description | example
 lecture_id | 강좌 아이디 | `63c152573ef71d00162f65cf`
 
 ### Output
-empty
+`200 empty`
 
 ### 에러
 - 강의 존재하지 않음: 404, errorcode: 0x4003
