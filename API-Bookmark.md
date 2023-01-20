@@ -30,10 +30,10 @@ semester | 학기 - 1(봄),2(여름),3(가을),4(겨울) | `1`
                     "id": "63c152573ef71d00162f65d3",
                     "day": 4.0,
                     "place": "83-401",
-                    "startTime": "14:00",
-                    "endTime": "16:50",
-                    "length": 3.0,
-                    "startPeriod": 6.0
+                    "start_time": "14:00",
+                    "end_time": "16:50",
+                    "len": 3.0,
+                    "start": 6.0
                 }
             ],
             "class_time_mask": [0, 0, 0, 0, 258048, 0, 0],
