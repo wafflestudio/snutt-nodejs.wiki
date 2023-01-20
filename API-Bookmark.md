@@ -26,15 +26,7 @@ semester | 학기 - 1(봄),2(여름),3(가을),4(겨울) | `1`
             "class_time": "",
             "real_class_time": "",
             "class_time_json": [],
-            "class_time_mask": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
+            "class_time_mask": [0, 0, 0, 0, 0, 0, 0],
             "classification": "교양",
             "credit": 2,
             "department": "기초교육원",
