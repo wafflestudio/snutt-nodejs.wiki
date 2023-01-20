@@ -20,22 +20,32 @@ semester | 학기 - 1(봄),2(여름),3(가을),4(겨울) | `1`
     "semester": 1,
     "lectures": [
         {
-            "id": "63c152573ef71d00162f65cf",
+            "id": "63c152573ef71d00162f65d2",
             "academic_year": "1학년",
             "category": "창의와 융합",
-            "class_time": "",
-            "real_class_time": "",
-            "class_time_json": [],
-            "class_time_mask": [0, 0, 0, 0, 0, 0, 0],
+            "class_time": "금(6-3)",
+            "real_class_time": "금(14:00~16:50)",
+            "class_time_json": [
+                {
+                    "id": "63c152573ef71d00162f65d3",
+                    "day": 4.0,
+                    "place": "83-401",
+                    "startTime": "14:00",
+                    "endTime": "16:50",
+                    "length": 3.0,
+                    "startPeriod": 6.0
+                }
+            ],
+            "class_time_mask": [0, 0, 0, 0, 258048, 0, 0],
             "classification": "교양",
-            "credit": 2,
+            "credit": 1,
             "department": "기초교육원",
-            "instructor": "김형렬",
-            "lecture_number": "002",
-            "quota": 1,
-            "remark": "인성교육에 대한 대안적 접근 연구",
-            "course_number": "054.002",
-            "course_title": "학생자율연구 2"
+            "instructor": "",
+            "lecture_number": "003",
+            "quota": 20,
+            "remark": "권리와 가치 * 지도교수 미정으로 수강제한",
+            "course_number": "054.003",
+            "course_title": "학생자율세미나"
         }
     ]
 }
