@@ -16,36 +16,54 @@ semester | 학기 - 1(봄),2(여름),3(가을),4(겨울) | `1`
 해당 학기 관심강좌 목록 반환
 ```json
 {
-    "year": 2023,
-    "semester": 1,
+    "year": 2018,
+    "semester": 2,
     "lectures": [
         {
-            "id": "63c152573ef71d00162f65d2",
-            "academic_year": "1학년",
+            "id": "5b361f4b5d04ae21b8212ebe",
+            "academicYear": "1학년",
             "category": "창의와 융합",
-            "class_time": "금(6-3)",
-            "real_class_time": "금(14:00~16:50)",
+            "class_time": "월(1-3)/수(1-3)/금(1-3)",
+            "real_class_time": "월(9:00~11:50)/수(9:00~11:50)/금(9:00~11:50)",
             "class_time_json": [
                 {
-                    "id": "63c152573ef71d00162f65d3",
-                    "day": 4.0,
-                    "place": "83-401",
-                    "start_time": "14:00",
-                    "end_time": "16:50",
+                    "id": "5b361f4b5d04ae21b8212ec1",
+                    "day": 0,
+                    "place": "014-207",
+                    "start_time": "9:00",
+                    "end_time": "11:50",
                     "len": 3.0,
-                    "start": 6.0
+                    "start": 1.0
+                },
+                {
+                    "id": "5b361f4b5d04ae21b8212ec0",
+                    "day": 2,
+                    "place": "014-207",
+                    "start_time": "9:00",
+                    "end_time": "11:50",
+                    "len": 3.0,
+                    "start": 1.0
+                },
+                {
+                    "id": "5b361f4b5d04ae21b8212ebf",
+                    "day": 4,
+                    "place": "014-207",
+                    "start_time": "9:00",
+                    "end_time": "11:50",
+                    "len": 3.0,
+                    "start": 1.0
                 }
             ],
-            "class_time_mask": [0, 0, 0, 0, 258048, 0, 0],
+            "classTimeMask": [264241152, 0, 264241152, 0, 264241152, 0, 0],
             "classification": "교양",
-            "credit": 1,
+            "credit": 3,
             "department": "기초교육원",
-            "instructor": "",
-            "lecture_number": "003",
-            "quota": 20,
-            "remark": "권리와 가치 * 지도교수 미정으로 수강제한",
-            "course_number": "054.003",
-            "course_title": "학생자율세미나"
+            "instructor": "안순태",
+            "lectureNumber": "001",
+            "quota": 25,
+            "remark": "공자『논어』- 공자에게 길을  묻다",
+            "courseNumber": "L0655.000300",
+            "courseTitle": "독서세미나-고전에 길을 묻다"
         }
     ]
 }
