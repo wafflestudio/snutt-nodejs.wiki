@@ -3,7 +3,14 @@
 관심강좌 조회
 
 ### Input (Example)
-Query: `?year=2023&semester=1`
+
+#### Query:
+`?year=2023&semester=1`
+
+name | description | example
+---- | ---- | ----
+year | 년도 | `2023`
+semester | 학기 - 1(봄),2(여름),3(가을),4(겨울) | `1`
 
 ### Output (Example)
 해당 학기 관심강좌 목록 반환
