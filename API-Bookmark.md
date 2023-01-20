@@ -21,7 +21,7 @@ semester | 학기 - 1(봄),2(여름),3(가을),4(겨울) | `1`
     "lectures": [
         {
             "id": "5b361f4b5d04ae21b8212ebe",
-            "academicYear": "1학년",
+            "academic_year": "1학년",
             "category": "창의와 융합",
             "class_time": "월(1-3)/수(1-3)/금(1-3)",
             "real_class_time": "월(9:00~11:50)/수(9:00~11:50)/금(9:00~11:50)",
@@ -54,16 +54,16 @@ semester | 학기 - 1(봄),2(여름),3(가을),4(겨울) | `1`
                     "start": 1.0
                 }
             ],
-            "classTimeMask": [264241152, 0, 264241152, 0, 264241152, 0, 0],
+            "class_time_mask": [264241152, 0, 264241152, 0, 264241152, 0, 0],
             "classification": "교양",
             "credit": 3,
             "department": "기초교육원",
             "instructor": "안순태",
-            "lectureNumber": "001",
+            "lecture_number": "001",
             "quota": 25,
             "remark": "공자『논어』- 공자에게 길을  묻다",
-            "courseNumber": "L0655.000300",
-            "courseTitle": "독서세미나-고전에 길을 묻다"
+            "course_number": "L0655.000300",
+            "course_title": "독서세미나-고전에 길을 묻다"
         }
     ]
 }
