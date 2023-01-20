@@ -6,6 +6,7 @@
  * [[Error Codes]]
  * [[Feedback|API Feedback]]
  * [[Basics and Authentication|API Basics and Auth]]
+ * [[Bookmark|API Bookmark]]
  * [[Coursebook|API Coursebook]]
  * [[Search Query|API Search Query]]
  * [[Colors|API Colors]]
