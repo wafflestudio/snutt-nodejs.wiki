@@ -14,6 +14,6 @@
  * [[Timetable|API Timetable]]
  * [[Notification|API Notification]]
  * [[User|API User]]
- * [[Shared Timetables|A|I SharedTimetables]]
+ * [[Shared Timetables|API SharedTimetables]]
 * Client (for ver 2.0)
  * [[StoryBoard|Client StoryBoard]]
