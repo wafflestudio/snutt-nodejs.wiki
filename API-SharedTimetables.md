@@ -1,30 +1,26 @@
-## GET /v1/shared_timetables/
+## GET /v1/shared-tables/
 유저가 가진 공유시간표 목록을 반환합니다.
 ### OUTPUT (Example)
 ``` JSON
 [
     {
-        "_id": "641327e66d785a4ab83f7af4",
-        "userId": "63941ce102cbe6001047d1bf",
-        "title": "진짜 공유받은 시간펴 이름바꿈",
-        "timetableId": "641325ed0537a3001683c649",
-        "createdAt": "2023-03-16T23:29:58.4",
-        "updatedAt": "2023-03-16T23:48:17.444",
-        "isDeleted": false
+        "id": "6416fa5cf874ed393bed983d",
+        "title": "얘는 곧 삭제할거임",
+        "created_at": "2023-03-19T21:04:44.664",
+        "updated_at": "2023-03-19T21:04:44.664",
+        "is_valid": true
     },
     {
-        "_id": "641330efc15d9e6fe3c07555",
-        "userId": "63941ce102cbe6001047d1bf",
-        "title": "얘는 곧 삭제할거임",
-        "timetableId": "64132c4b0537a3001683c656",
-        "createdAt": "2023-03-17T00:08:31.053",
-        "updatedAt": "2023-03-17T00:08:31.053",
-        "isDeleted": false
+        "id": "6416fa79f874ed393bed983e",
+        "title": "gongyou",
+        "created_at": "2023-03-19T21:05:13.146",
+        "updated_at": "2023-03-19T21:05:13.146",
+        "is_valid": true
     }
 ]
 ```
 ***
-## POST /v1/shared_timetables/
+## POST /v1/shared-tables/
 공유시간표를 새로 생성합니다. 
 
 
@@ -45,7 +41,7 @@ TIMETABLE_NOT_FOUND(HttpStatus.NOT_FOUND, 40400, "timetable_id가 유효하지 �
 ```
 ***
 
-## GET shared_timetables/:id/
+## GET shared-tables/:id/
 해당 공유 시간표의 정보를 반환합니다.
 ### Output
 ```JSON
@@ -114,7 +110,7 @@ TIMETABLE_NOT_FOUND(HttpStatus.NOT_FOUND, 40400, "timetable_id가 유효하지 �
 }
 ```
 ***
-## PUT shared_timetables/:id/
+## PUT shared-tables/:id/
 공유 시간표 제목을 수정합니다. 
 
 ### body
@@ -127,7 +123,7 @@ title | 공유 시간표의 제목 | `새로운 제목`
 실패시 적절한 http status code와 함께 `{ errcode: string, message: string }`
 
 ***
-## DELETE shared_timetables/:id/
+## DELETE shared-tables/:id/
 공유시간표를 삭제합니다. 
 
 ### Output
