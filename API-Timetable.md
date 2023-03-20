@@ -92,15 +92,19 @@ name | description | example
 title | 새 테이블 이름 | `'나의 테이블'`
 ### Output
 유저가 가진 테이블 목록을 반환합니다. 위 `GET tables/` 참고.
-실패시 적절한 http status code와 함께 `{ errcode: string, message: string }`
 
 ***
 ## POST tables/:timetable_id/lecture/:lecture_id
 Search query에서 찾은 강의를 테이블에 삽입합니다.
 
+name | description | example
+---- | ---- | ----
+is_forced | 강의 충돌 무시 강제 업데이트 | false
+
 ### Output
 삽입된 lecture가 포함된 테이블 객체를 반환합니다. 위 `GET tables/:id/` 참고.
 실패시 적절한 http status code와 함께 `{ errcode: string, message: string }`
+강의 충돌 시 `{ errcode: string, message: string, ext: {confirm_message: string} }`
 
 ***
 ## POST tables/:timetable_id/lecture/
@@ -109,9 +113,11 @@ Search query에서 찾은 강의를 테이블에 삽입합니다.
 name | description | example
 ---- | ---- | ----
 lecture | json object of lecture to add |
+is_forced | 강의 충돌 무시 강제 업데이트 | false
 ### Output
 삽입된 lecture가 포함된 테이블 객체를 반환합니다. 위 `GET tables/:id/` 참고.
 실패시 적절한 http status code와 함께 `{ errcode: string, message: string }`
+강의 충돌 시 `{ errcode: string, message: string, ext: {confirm_message: string} }`
 
 ***
 ## PUT tables/:table_id/lecture/:lecture_id
@@ -119,9 +125,13 @@ lecture | json object of lecture to add |
 
 ### Input
 업데이트할 강의의 JSON. 강의 JSON 전체가 아닌 업데이트하고자 하는 일부 요소만을 포함합니다. course_number와 lecture_number는 수정할 수 없으며 에러가 반환됩니다.
+name | description | example
+---- | ---- | ----
+is_forced | 강의 충돌 무시 강제 업데이트 | false
 ### Output
 업데이트된 lecture가 포함된 테이블 객체를 반환합니다. 위 `GET tables/:id/` 참고.
 실패시 적절한 http status code와 함께 `{ errcode: string, message: string }`
+강의 충돌 시 `{ errcode: string, message: string, ext: {confirm_message: string} }`
 
 ***
 
