@@ -27,6 +27,7 @@ limit | Pagination limit. Default = 20 | `20`
 ```
 
 ### Sample Output
+- 수강스누에 신입생정원이 있는 경우에만 freshmanQuota 존재 ( 없는 경우 null )
 ```json
 [
   {
