@@ -107,6 +107,44 @@ limit | Pagination limit. Default = 20 | `20`
       }
     ],
     "__v": 0
-  }
+  },
+  {
+    "year": 2016,
+    "semester": 1,
+    "classification": "교양",
+    "department": "",
+    "academic_year": "1학년",
+    "course_number": "111.111",
+    "lecture_number": "001",
+    "course_title": "대학영어1",
+    "credit": 1,
+    "class_time": "월(1-2)",
+    "real_class_time": "월(09:00~10:00)",
+    "instructor": "이혁재",
+    "quota": 20,
+    "freshmanQuota": 20,
+    "enrollment": 4,
+    "remark": "",
+    "category": "",
+    "_id": "576e4c63448362ae249e73e6",
+    "class_time_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      251658240
+    ],
+    "class_time_json": [
+      {
+        "day": 5,
+        "start": 1,
+        "len": 2,
+        "place": "301-103",
+        "_id": "576e4c63448362ae249e73e7"
+      }
+    ],
+    "__v": 0
+  },
 ]
 ```
