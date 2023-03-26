@@ -148,3 +148,12 @@ is_forced | 강의 충돌 무시 강제 업데이트 | false
 ### Output
 삭제된 lecture가 있던 현재 테이블 객체를 반환합니다. 위 `GET tables/:id/` 참고.
 실패시 적절한 http status code와 함께 `{ errcode: string, message: string }`
+
+***
+## GET tables/:table_id/links
+공유용 링크를 조회합니다. 
+### Output
+```
+https://snuttdev.page.link/oySD
+```
+실패시 적절한 http status code와 함께 `{ errcode: string, message: string }`
